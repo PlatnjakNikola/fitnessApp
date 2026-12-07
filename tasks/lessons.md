@@ -1,5 +1,6 @@
 # Lekcije
 
+## Od Nikole
 - Samo web (PWA). Ne predlagati Play Store ni App Store.
 - Kad Nikola kaže "kreni u izradu", ne raditi više skice, nego kod.
 - Kilaža i ponavljanja se upisuju tipkanjem, ne plus i minus gumbima.
@@ -7,5 +8,13 @@
 - Kad pokazujem dizajn ili ekrane, poslati slike u chat, ne samo opis.
 - Nikad bugarski čučanj, ni u planu ni u zamjenama. Uvoz iz drugih aplikacija ga mapira na iskorake s bučicama.
 - Uvijek zagrijavanje pa razgibavanje zglobova prije prve serije.
-- Nakon pisanja u Dexie i odmah navigacije, živi upit još nema novi zapis: ekran mora pričekati trenutak prije preusmjeravanja.
+- Želi kod bez grešaka i što jednostavniji: prije "gotovo" neovisni pregled i testovi koji bi pali na starom kodu.
+
+## Iz pregleda koda
+- Provjera pa upis (je li trening već završen, postoji li otvoren) ide u istu Dexie transakciju, inače dvostruki dodir upiše dvaput.
+- Nakon upisa i odmah navigacije živi upit još nema novi zapis: ekran pričeka trenutak prije preusmjeravanja (`useJosUcitava`).
+- Efekt ne smije ovisiti o callbacku koji roditelj stvara u svakom renderu; zadnji callback čuvati u ref-u.
+- Svaki tekst u sučelju mora odgovarati kodu (što DOTS treba, koji period trofej gleda).
+- Sve što korisnik tipka provjeriti prema realnom rasponu i dati način da se kriv unos obriše.
+- Plan nikad ne smije "u nuždi" uzeti vježbu koja opterećuje bolni zglob; prazan slot je bolji.
 - Hrvatska množina (1 serija, 2 serije, 5 serija) ide kroz `mn()`, ne ručno.
