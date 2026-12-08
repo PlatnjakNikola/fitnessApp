@@ -84,3 +84,14 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 
 ## Za kasnije (nakon lige)
 - [ ] Ciljana kilaža: korisnik upiše željenu kilažu, app predloži realan rok; može upisati svoj rok, ali ne ekstreman (ograničenje tjednog gubitka prema kilaži i dobi, npr. najviše oko 1 % tjelesne mase tjedno)
+
+## Drugi krug s mobitela (8. 12. 2026.)
+- [x] Trajanje bez opisa "Do 5 vježbi i trup"
+- [x] Superserije i drop serije: prekidači na vježbi u planu, u predlošcima prema Nikolinom planu, u treningu A pa B bez odmora pa odmor; drop serija odmah nakon zadnje s ~20 % manje (na korak šipke ili bučice), ne mijenja prijedlog kilaže
+- [x] Trajanje broji blokove: superserija je jedan blok
+- [x] Push: tri vježbe za biceps (sprava za pregib u superseriji s letenjem, kosa klupa u superseriji s potiskom iznad glave, čekić)
+- [x] Gotove serije: nema novog reda, ide se na sljedeću nedovršenu vježbu; "Dodaj seriju"; nakon zadnje serije zadnje vježbe otvara se Završi trening s istezanjem
+- [x] Ocjena "Kako je bilo?" ostaje i kad se prebaci na drugu vježbu
+- [x] Mišićne skupine: Prsa, Leđa, Ramena, Ruke, Noge, Trup s 18 podskupina; biranje vježbi s čipovima skupina, vlastita vježba bira mišić, zamjene nude isti mišić; nova Abdukcija; rang i dalje po obrascima pokreta
+- [x] Boostcamp pregledan (tasks/boostcamp.md), prijedlog poslan
+- [x] 94 testa, dva e2e testa (drugi: superserija, drop, prelazak, Dodaj seriju, kraj)
