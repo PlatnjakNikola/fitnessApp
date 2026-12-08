@@ -119,4 +119,4 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Kartica zagrijavanja: kad su zagrijavanje i razgibavanje označeni, kratko piše "Warmed up. Let's go" pa se skupi i makne
 - [x] Kraj treninga: popis Warm-up, Joint mobility, Workout, Core, Stretching se redom označava kvačicama s animacijom i zvukom, pa tek onda bodovi
 - [x] Tjedan odmora: nakon 8 tjedana treninga zaredom tjedan pauze (kartica na Danas, "Train anyway", niz tjedana ostaje, faze i valovi stoje); tjedan bez treninga resetira brojanje; isključivo u Postavkama
-- [ ] Prijedlog zamjene za propušten dan: čeka pojašnjenje
+- [x] Propušteni dani: jedan propušten dan se ne dira (rotacija ide dalje). Tri tjedna zaredom manje treninga od plana: kartica na Danas nudi split s manje dana (prosjek tih tjedana, najmanje 2), "Keep" je skriva dok ne prođu još tri takva tjedna; ne za programe iz knjižnice
