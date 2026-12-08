@@ -120,3 +120,7 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Kraj treninga: popis Warm-up, Joint mobility, Workout, Core, Stretching se redom označava kvačicama s animacijom i zvukom, pa tek onda bodovi
 - [x] Tjedan odmora: nakon 8 tjedana treninga zaredom tjedan pauze (kartica na Danas, "Train anyway", niz tjedana ostaje, faze i valovi stoje); tjedan bez treninga resetira brojanje; isključivo u Postavkama
 - [x] Propušteni dani: jedan propušten dan se ne dira (rotacija ide dalje). Tri tjedna zaredom manje treninga od plana: kartica na Danas nudi split s manje dana (prosjek tih tjedana, najmanje 2), "Keep" je skriva dok ne prođu još tri takva tjedna; ne za programe iz knjižnice
+
+## Četvrti krug (8. 12. 2026. navečer)
+- [x] Pitanje nakon serije prati način ocjenjivanja (Feel / RIR / RPE), u seriji piše "1 RIR" ili "RPE 8"
+- [x] Rang po mišiću: Napredak → Muscles → "Rank per muscle" (karta tijela u bojama ranga, legenda, popis s vježbom koja je dala rang); glavni dizovi po svojim standardima, izolacija po standardima sa Strength Levela (omjer s kilažom, ponavljanja do 20 računaju se kao najviše 15); "Sets per muscle" ostaje kao druga kartica
