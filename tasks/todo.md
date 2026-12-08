@@ -52,3 +52,27 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 ### Rezultat
 - 69 testova (Vitest) prolazi u četiri vremenske zone; tipovi aplikacije i e2e testa čisti; build prolazi.
 - E2e test (`e2e/rangiraj.spec.ts`) prolazi lokalno, i u UTC-u kao na GitHubu. Kad sam namjerno vratio grešku sa sheetom, test je pao na tom koraku.
+
+## Prve primjedbe s mobitela (8. 12. 2026.)
+- [x] Prvi ekran: "Tvoj put od miša do gorile." umjesto imena; na početnom zaslonu "Gorila" (interni ključ `rangiraj` ostaje u bazi i kopiji)
+- [x] Cilj bez raspona ponavljanja u opisu; izolacijske vježbe imaju svoj raspon (ramena i listovi 12 do 20, ruke 10 do 15) bez obzira na cilj
+- [x] Zglobovi: lijevo i desno koljeno, donja leđa, kukovi, gležnjevi, ramena, laktovi, zapešća
+  - dvije razine po vježbi: `opterecuje` (plan je izbjegava) i `oprez` (plan je smije dati, uz savjet)
+  - savjet u treningu po zglobu; kod jednog koljena "kreni slabijom nogom" ili "ne prebacuj težinu"; "Više ne prikazuj" po vježbi, vraćanje u Postavkama
+  - stari profili s jednim `koljeno` rade kao oba koljena
+- [x] Više mjesta: glavno je najbolje opremljeno; na Danas "Teretana / Doma" za taj dan; "Trbuh i trup radim doma" pravi zaseban trening (+20 XP jednom dnevno, ne broji se u tjedni cilj ni niz)
+- [x] Odabir rasporeda umjesto broja dana; novi Push, Pull, Noge za 3 dana
+- [x] Predlošci: Cijelo tijelo 2 i 3 dana = Nikolin F1; Push, Pull, Noge + Gornji i Donji = Nikolin F3; ostali složeni po istim pravilima; 19 novih vježbi (sprave i sajle iz njegovih planova)
+- [x] Ekran "Tvoj plan" nakon pitanja i iz Postavki: promjena vježbe (popis po skupinama, traženje, "Dodaj svoju vježbu"), serije i ponavljanja, makni, dodaj, povlačenje za ručku (i strelice na tipkovnici), promjena rasporeda
+  - ručno uređen plan nosi oznaku; promjena cilja, trajanja, mjesta ili zglobova pita prije nego ga složi ispočetka; zamjene ostaju
+- [x] U treningu "Zamijeni" za zauzetu spravu: bilo koja vježba, serije idu pod nju (npr. sprava za prsa umjesto bencha i dalje ulazi u rang)
+- [x] Testovi za sve gore, e2e prolaz, provjera na GitHubu
+
+### Rezultat
+- 81 test (Vitest) prolazi u četiri vremenske zone, uključujući provjeru da predlošci spominju samo postojeće vježbe (tako je ulovljena i krivo sklonjena rečenica "na desnom nogu").
+- E2e prolazi lokalno i u UTC-u: novi tok prvog pokretanja, povlačenje u planu, dan doma, uređivanje plana iz Postavki.
+- Pregledao sam ekrane na 360×780 u tamnoj temi: pitanja, plan, odabir vježbe, Danas, savjet u treningu.
+- Otvoreno: dan doma koristi automatski plan za dom, ne ručne izmjene; dan "Noge i trbuh" kad trup ide doma nema trbuh, ime ostaje.
+
+## Za kasnije (nakon lige)
+- [ ] Ciljana kilaža: korisnik upiše željenu kilažu, app predloži realan rok; može upisati svoj rok, ali ne ekstreman (ograničenje tjednog gubitka prema kilaži i dobi, npr. najviše oko 1 % tjelesne mase tjedno)

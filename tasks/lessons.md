@@ -18,3 +18,7 @@
 - Sve što korisnik tipka provjeriti prema realnom rasponu i dati način da se kriv unos obriše.
 - Plan nikad ne smije "u nuždi" uzeti vježbu koja opterećuje bolni zglob; prazan slot je bolji.
 - Hrvatska množina (1 serija, 2 serije, 5 serija) ide kroz `mn()`, ne ručno.
+
+- Zamjena teksta skriptom: tražim točno jedno pojavljivanje (`count == 1`), jer `name: 'X'` pogađa i `short_name: 'X'`.
+- E2e povlačenje i klikovi: prvo pomakni red na sredinu ekrana. Donja fiksna traka prekriva sve pri dnu, pa `elementFromPoint` vrati traku.
+- Hrvatski padeži u generiranim rečenicama ("na desnu nogu", "desnom nogom") imaju svoj test; jedna varijabla za oba padeža daje krivu rečenicu.
