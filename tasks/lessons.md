@@ -26,3 +26,4 @@
 - Playwright `page.clock` zamrzne i CSS animacije: prije snimke `clock.resume()` pa pričekati.
 - Ekran koji kopira podatke iz živog upita u `useState` dobije stare podatke ako se otvori odmah nakon upisa. Dok korisnik nema promjena, efekt prati spremljeno stanje.
 - Zastavica "korisnik je mijenjao" ne smije se postaviti kod automatski napravljenog plana, inače upozorenja i oznake lažu.
+- Kvačica koju upisuje živi upit (Dexie) ne mijenja se odmah nakon klika: u e2e `click()` pa `toBeChecked()`, ne `check()`.

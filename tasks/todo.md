@@ -116,5 +116,7 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] 114 testova, tri e2e testa (treći: knjižnica, 1RM, postoci, zagrijavanje, ploče, bilješke, karta mišića)
 - [x] Loopday prijedlozi (tasks/loopday.md): Nikola ne želi provjeru spremnosti, "samo X minuta", +15/-15, sliku sažetka ni ništa s propuštenim danima
 - [x] Bugarski čučanj u popisu za druge korisnike (4 verzije, zastavica `rucno`), plan, programi i zamjene ga nikad ne biraju; uvoz iz Hevyja/Stronga ga sad prepoznaje
-- [ ] Mirniji ekran treninga (kartica "Before your first set" se skupi nakon prve serije): čeka odgovor
+- [x] Kartica zagrijavanja: kad su zagrijavanje i razgibavanje označeni, kratko piše "Warmed up. Let's go" pa se skupi i makne
+- [x] Kraj treninga: popis Warm-up, Joint mobility, Workout, Core, Stretching se redom označava kvačicama s animacijom i zvukom, pa tek onda bodovi
+- [x] Tjedan odmora: nakon 8 tjedana treninga zaredom tjedan pauze (kartica na Danas, "Train anyway", niz tjedana ostaje, faze i valovi stoje); tjedan bez treninga resetira brojanje; isključivo u Postavkama
 - [ ] Prijedlog zamjene za propušten dan: čeka pojašnjenje
