@@ -22,3 +22,7 @@
 - Zamjena teksta skriptom: tražim točno jedno pojavljivanje (`count == 1`), jer `name: 'X'` pogađa i `short_name: 'X'`.
 - E2e povlačenje i klikovi: prvo pomakni red na sredinu ekrana. Donja fiksna traka prekriva sve pri dnu, pa `elementFromPoint` vrati traku.
 - Hrvatski padeži u generiranim rečenicama ("na desnu nogu", "desnom nogom") imaju svoj test; jedna varijabla za oba padeža daje krivu rečenicu.
+- CSS 3D okretanje: `opacity` ne smije biti na elementu s `preserve-3d` (spljošti 3D); prozirnost ide na omotač, a lica dobiju `backface-visibility: hidden`.
+- Playwright `page.clock` zamrzne i CSS animacije: prije snimke `clock.resume()` pa pričekati.
+- Ekran koji kopira podatke iz živog upita u `useState` dobije stare podatke ako se otvori odmah nakon upisa. Dok korisnik nema promjena, efekt prati spremljeno stanje.
+- Zastavica "korisnik je mijenjao" ne smije se postaviti kod automatski napravljenog plana, inače upozorenja i oznake lažu.

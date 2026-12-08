@@ -95,3 +95,23 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Mišićne skupine: Prsa, Leđa, Ramena, Ruke, Noge, Trup s 18 podskupina; biranje vježbi s čipovima skupina, vlastita vježba bira mišić, zamjene nude isti mišić; nova Abdukcija; rang i dalje po obrascima pokreta
 - [x] Boostcamp pregledan (tasks/boostcamp.md), prijedlog poslan
 - [x] 94 testa, dva e2e testa (drugi: superserija, drop, prelazak, Dodaj seriju, kraj)
+
+## Treći krug: engleski, animacije, Boostcamp prijedlozi (8. 12. 2026.)
+- [x] Animacije značaka: kovanica koja padne i okrene se, zrake, iskre, zvuk; XP se broji, stavke ulaze jedna po jedna
+- [x] Superserija nikad isti mišić u predlošcima; korisnik može sam spojiti (uz upozorenje)
+- [x] Cijelo sučelje na engleskom, 336 vježbi (76 starih id-jeva ostaje, 260 novih); bez bugarskog čučnja, dodan običan split čučanj
+- [x] 1. Odmor po vježbi (teške 2:30, složene 2:00, izolacija 1:15) i ručno u planu
+- [x] 2. Generator zagrijavajućih serija (40/60/80 %) i kalkulator ploča po strani, težina šipke u Postavkama
+- [x] 3. RIR ili RPE umjesto osjećaja (Postavke), ocjena vodi progresiju
+- [x] 4. Rekordi po broju ponavljanja na stranici vježbe
+- [x] 5. Bilješka uz vježbu (ostaje za idući put) i uz trening
+- [x] 6. Dodir na "Last time" prepiše prošlu seriju
+- [x] 7. Serije po mišiću s toplinskom kartom tijela (Napredak → Muscles), cilj po mišiću
+- [x] 8. Tjedni pregled nedjeljom i ponedjeljkom, dijeljenje slike
+- [x] 9. Tjedni i faze (3+1 deload, blokovi), postotak serija i napor po fazi, "Start from week 1"
+- [x] 10. RPE i % 1RM po vježbi u planu, 1RM se upiše jednom, AMRAP zadnja serija
+- [x] Knjižnica programa: StrongLifts, Starting Strength, GZCLP, 5/3/1 BBB (valovi po serijama), PHUL, Reddit PPL, PHAT, Arnold, Bro split, Glute focus, Home dumbbell, Bodyweight
+- [x] Popravak: uređivač plana nije vidio upravo pokrenut program (sad prati spremljeni plan dok nema promjena)
+- [x] Popravak: program nije "your edits" dok ga korisnik ne promijeni
+- [x] 114 testova, tri e2e testa (treći: knjižnica, 1RM, postoci, zagrijavanje, ploče, bilješke, karta mišića)
+- [ ] Loopday prijedlozi (tasks/loopday.md), čeka odobrenje
