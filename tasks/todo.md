@@ -9,7 +9,7 @@
 - [x] Kartica za dijeljenje (PNG 1080×1920, bez kilaže)
 - [x] Ikone, manifest, vercel.json, README
 - [x] Provjera: testovi, tsc, build, prolaz kroz aplikaciju u pregledniku
-- [ ] Push na GitHub kad stigne ime repoa, spajanje s Vercelom
+- [ ] Push na GitHub kad repo postoji, spajanje s Vercelom
 
 ## Faza 2 (kasnije)
 - [ ] Računi (Supabase) i tjedna liga Mouse → Gorilla
@@ -40,3 +40,15 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - 63 testa (24 nova, od toga 10 integracijskih nad pravom bazom u fake-indexeddb), `tsc -b` čist, build prolazi.
 - Prolaz u Chromeu na 360×780 s 32 provjere, sve prolaze, konzola bez grešaka. Ista skripta na staroj verziji pada već na četvrtoj provjeri.
 - Ostavljeno za kasnije: brzina s puno povijesti (svaka spremljena serija ponovno čita sve tablice; osjetit će se tek nakon par godina podataka ili velikog uvoza).
+
+## Faze 1 do 4 (8. 12. 2026.)
+- [x] Sigurnosna kopija: jedna JSON datoteka sa svim tablicama, provjera prije vraćanja, vraćanje iz Postavki ili s prvog ekrana na novom mobitelu, podsjetnik na Danas nakon 5 treninga ako kopija nije rađena 30 dana
+- [x] Ekran ostaje upaljen dok je otvoren trening (Wake Lock, ponovno nakon povratka u aplikaciju); dva kratka zvuka i vibracija na kraju odmora, prekidač u Postavkama
+- [x] Trajna zamjena vježbe u planu: dodir na vježbu u Postavkama, nude se samo vježbe iz iste skupine koje odgovaraju opremi i zglobovima (i vlastite); zamjena ostaje kad se plan ponovno složi, može se vratiti; brisanje vlastite vježbe vraća izvornu
+- [x] Promjena cilja, opreme ili zglobova zadrži odabrani split
+- [x] Testovi na GitHubu: tipovi, Vitest, build i Playwright prolaz kroz aplikaciju na svaki push
+- [ ] Faza 5, računi i liga: nakon GitHuba
+
+### Rezultat
+- 69 testova (Vitest) prolazi u četiri vremenske zone; tipovi aplikacije i e2e testa čisti; build prolazi.
+- E2e test (`e2e/rangiraj.spec.ts`) prolazi lokalno, i u UTC-u kao na GitHubu. Kad sam namjerno vratio grešku sa sheetom, test je pao na tom koraku.
