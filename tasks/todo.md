@@ -74,5 +74,13 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - Pregledao sam ekrane na 360×780 u tamnoj temi: pitanja, plan, odabir vježbe, Danas, savjet u treningu.
 - Otvoreno: dan doma koristi automatski plan za dom, ne ručne izmjene; dan "Noge i trbuh" kad trup ide doma nema trbuh, ime ostaje.
 
+## Zgibovi s pomoći (8. 12. 2026.)
+- [x] Zgibovi, zgibovi pothvatom i propadanja imaju polje "Pomoć (kg)"; prazno je bez pomoći
+- [x] Serija s pomoći vrijedi kao zgibovi bez pomoći: (kilaža − pomoć) kroz Epley, natrag na kilažu. Manja pomoć je rekord, rang tek kad vrijedi bar malo bez pomoći
+- [x] Prijedlog: sve serije do vrha = pomoć −2,5 kg; na 2,5 kg sljedeći korak je bez pomoći
+- [x] Detalj vježbe s pomoći pokazuje snagu u % tjelesne težine (100 % = jedno ponavljanje bez pomoći)
+- [x] Posebna vježba "Zgibovi s pomoći" spojena u Zgibove; stari id se prepiše u serijama, treninzima, planu, profilu i nakon vraćanja kopije
+- [x] Testovi (86) i e2e s upisom pomoći
+
 ## Za kasnije (nakon lige)
 - [ ] Ciljana kilaža: korisnik upiše željenu kilažu, app predloži realan rok; može upisati svoj rok, ali ne ekstreman (ograničenje tjednog gubitka prema kilaži i dobi, npr. najviše oko 1 % tjelesne mase tjedno)
