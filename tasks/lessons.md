@@ -6,7 +6,7 @@
 - Kilaža i ponavljanja se upisuju tipkanjem, ne plus i minus gumbima.
 - Nazivi rangova i liga ostaju na engleskom (Bronze … Champion, Mouse … Gorilla), ostatak sučelja na hrvatskom.
 - Kad pokazujem dizajn ili ekrane, poslati slike u chat, ne samo opis.
-- Nikad bugarski čučanj, ni u planu ni u zamjenama. Uvoz iz drugih aplikacija ga mapira na iskorake s bučicama.
+- Nikola nikad ne radi bugarski čučanj. U popisu postoji za druge korisnike (zastavica `rucno`), ali ga plan, programi i prijedlozi zamjena nikad sami ne biraju.
 - Uvijek zagrijavanje pa razgibavanje zglobova prije prve serije.
 - Želi kod bez grešaka i što jednostavniji: prije "gotovo" neovisni pregled i testovi koji bi pali na starom kodu.
 

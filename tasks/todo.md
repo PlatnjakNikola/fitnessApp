@@ -114,4 +114,7 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Popravak: uređivač plana nije vidio upravo pokrenut program (sad prati spremljeni plan dok nema promjena)
 - [x] Popravak: program nije "your edits" dok ga korisnik ne promijeni
 - [x] 114 testova, tri e2e testa (treći: knjižnica, 1RM, postoci, zagrijavanje, ploče, bilješke, karta mišića)
-- [ ] Loopday prijedlozi (tasks/loopday.md), čeka odobrenje
+- [x] Loopday prijedlozi (tasks/loopday.md): Nikola ne želi provjeru spremnosti, "samo X minuta", +15/-15, sliku sažetka ni ništa s propuštenim danima
+- [x] Bugarski čučanj u popisu za druge korisnike (4 verzije, zastavica `rucno`), plan, programi i zamjene ga nikad ne biraju; uvoz iz Hevyja/Stronga ga sad prepoznaje
+- [ ] Mirniji ekran treninga (kartica "Before your first set" se skupi nakon prve serije): čeka odgovor
+- [ ] Prijedlog zamjene za propušten dan: čeka pojašnjenje
