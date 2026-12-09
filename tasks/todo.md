@@ -124,3 +124,11 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 ## Četvrti krug (8. 12. 2026. navečer)
 - [x] Pitanje nakon serije prati način ocjenjivanja (Feel / RIR / RPE), u seriji piše "1 RIR" ili "RPE 8"
 - [x] Rang po mišiću: Napredak → Muscles → "Rank per muscle" (karta tijela u bojama ranga, legenda, popis s vježbom koja je dala rang); glavni dizovi po svojim standardima, izolacija po standardima sa Strength Levela (omjer s kilažom, ponavljanja do 20 računaju se kao najviše 15); "Sets per muscle" ostaje kao druga kartica
+
+## Peti krug: zagrijavanje, prvi trening, opisi vježbi (9. 12. 2026.)
+- [x] Zagrijavanje se može urediti (Postavke → Warm-up): opće zagrijavanje i popis razgibavanja, predloženo kao početno, "Reset to suggested"
+- [x] Obavezne zagrijavajuće serije na svakoj compound vježbi s kilažom: 3 serije (40/60/80 %) iz radne kilaže (prijedlog iz prošlog puta, % od 1RM ili upisano), glavni gumb prvo ide kroz njih (Nikola: 3 na svakoj, ne samo na prvoj)
+- [x] Uputa na prvom treningu nekog dana: kilaže upisuješ sam, idući put ih app stavlja i podiže
+- [x] Opis za svih 340 vježbi (koraci + glavna napomena), na stranici vježbe i u treningu ("How to")
+- [x] Jeff Nippard YouTube link gdje stvarno postoji njegov video za tu vježbu, inače ništa (14 vježbi, 13 videa)
+- [x] Testovi, e2e, slike ekrana, push
