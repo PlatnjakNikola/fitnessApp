@@ -136,3 +136,9 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 ## Šesti krug (10. 12. 2026.)
 - [x] Ocjena serije (osjećaj / RIR / RPE prema Postavkama) unosi se uz kilažu i ponavljanja, u vlastitoj kućici, i obavezna je za svaku novu radnu i drop seriju; više se ne pita nakon serije (ni na idućoj vježbi)
 - [x] Kartica zagrijavanja: dva kratka reda s kvačicom; dodir otvara pregledan popis (opće zagrijavanje, numerirano razgibavanje s brojem ponavljanja), "Mark done" i "Done, let's go"
+- [x] Superset jasno označen: ljubičasta traka "Superset A" s A1/A2 iznad vježbe (dodir prebacuje), ista oznaka u donjoj traci, spojeni segmenti na traci napretka, A1/A2 u popisu vježbi
+- [x] Prijelaz između vježbi: nova vježba uklizi sa strane s koje dolazi (0,28 s, jaki ease-out); kvačica gotove serije "pukne"
+- [x] Odmor u donjoj traci iznad glavnog gumba: veliki brojevi, traka koja se prazni, Skip; kad istekne, narančasto "Go"; superset i drop serija gase stari odmor
+- [x] Ispod gumba piše kamo serija vodi ("Up next: A2 Preacher Curl, no rest", "Then rest, and the next set", "Last set of the workout")
+- [x] Iz videa o dizajnu: tabular brojevi, balansirani naslovi, gumbi koji se lagano stisnu, sheet koji klizne gore, jedan ease-out za sve
+- [x] Iz videa o pravnim stvarima: Postavke → Privacy and health (podaci samo na mobitelu, bez praćenja i kolačića, savjeti nisu medicinski savjet); fontovi su već lokalni (nema Google Fonts)
