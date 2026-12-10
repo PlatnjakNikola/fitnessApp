@@ -132,3 +132,7 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Opis za svih 340 vježbi (koraci + glavna napomena), na stranici vježbe i u treningu ("How to")
 - [x] Jeff Nippard YouTube link gdje stvarno postoji njegov video za tu vježbu, inače ništa (14 vježbi, 13 videa)
 - [x] Testovi, e2e, slike ekrana, push
+
+## Šesti krug (10. 12. 2026.)
+- [x] Ocjena serije (osjećaj / RIR / RPE prema Postavkama) unosi se uz kilažu i ponavljanja, u vlastitoj kućici, i obavezna je za svaku novu radnu i drop seriju; više se ne pita nakon serije (ni na idućoj vježbi)
+- [x] Kartica zagrijavanja: dva kratka reda s kvačicom; dodir otvara pregledan popis (opće zagrijavanje, numerirano razgibavanje s brojem ponavljanja), "Mark done" i "Done, let's go"
