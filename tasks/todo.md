@@ -142,3 +142,4 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Ispod gumba piše kamo serija vodi ("Up next: A2 Preacher Curl, no rest", "Then rest, and the next set", "Last set of the workout")
 - [x] Iz videa o dizajnu: tabular brojevi, balansirani naslovi, gumbi koji se lagano stisnu, sheet koji klizne gore, jedan ease-out za sve
 - [x] Iz videa o pravnim stvarima: Postavke → Privacy and health (podaci samo na mobitelu, bez praćenja i kolačića, savjeti nisu medicinski savjet); fontovi su već lokalni (nema Google Fonts)
+- [x] Kad odmor istekne ili se stisne Skip, ponavljanja se isprazne (zadnji broj ostaje kao sivi nagovještaj), kilaža ostaje; ako si za vrijeme odmora već upisao ponavljanja, ne dira ih
