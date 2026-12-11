@@ -156,3 +156,10 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] "Last time" dodir i uređivanje stare serije i dalje upisuju vrijednosti (to je svjestan odabir)
 - [x] Uvođenje: novi korak "How do you want to rate your sets?" (osjećaj / RIR / RPE), ništa unaprijed odabrano, sprema se u profil
 - [x] Provjera: tsc, vitest 130, build, Playwright 4/4, slike ekrana
+
+## Deveti krug: faze sam (11. 12. 2026.)
+- [x] "This week is week N" u Weeks and phases (umjesto "Start from week 1"): početak plana na ponedjeljak, tjedni odmora se ne broje; faze sjednu na pravi tjedan
+- [x] Svaka faza pokazuje svoje tjedne ("Weeks 11 to 16 · this week")
+- [x] Napomena kad faze imaju svoj deload, a uključen je tjedan odmora nakon 8 tjedana (link na Postavke)
+- [x] Raspored polja faze na uskom ekranu: "Sets %" više ne ispada desno izvan kartice
+- [x] Provjera: tsc, vitest 131, build, Playwright 4/4 (novi korak: Nikolin plan, tjedan 12), slika ekrana
