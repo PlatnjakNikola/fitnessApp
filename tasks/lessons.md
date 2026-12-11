@@ -31,3 +31,4 @@
 - Ime appa je Musculus. "Gorila" i "From mouse to gorilla" nisu ime (lige Mouse → Gorilla ostaju kao nazivi liga).
 - Novi tab u e2e (context.newPage) ne dobiva page.addInitScript: skripte koje moraju vrijediti svuda idu na context.
 - Nikoli "wow" ne znači neon, sjaj i čestice (to izgleda kao AI). Radi tipografija, papir i tinta, jedan naglasak (žar), naljepnica, šala u tekstu.
+- Logo i slične stvari ukusa: ne pogađati treći put, nego pokazati nekoliko smjerova na slici, pa po njegovom izboru raditi varijante (dizajn, pa boje).

@@ -180,3 +180,6 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Naslovna između prve i zadnje: veliki grb koji se penje kroz ravni prsten (bez neona i čestica), latinska rečenica, "Heavy things don't lift themselves."
 - [x] Logo: bijeli miš odlučnog pogleda, uši su utezi (žar s rupom), na tamnoj podlozi; sve ikone
 - [x] Provjera: tsc, vitest 133, build, Playwright 4/4, slike ekrana obje teme
+
+## Trinaesti krug: logo (11. 12. 2026.)
+- [x] Logo 8-2: M drži šipku koja se savija pod težinom, šipka jasno iznad M-a, svijetlo na crnom s narančastim utezima; M pretvoren u putanju (bez fonta), sve ikone i favicon
