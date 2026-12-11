@@ -199,3 +199,5 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Provjera: tsc, vitest 133 (365, bez duplikata, sve različito kroz godinu), build, Playwright 4/4, slika
 - [x] Animacija naslovne realističnija: kolut sporiji (4,2 s), iskra na vrhu koluta u boji ranga, grb se okreće kao prava medalja (3D okret, tamniji kad je bočno, sjena se sužava), ime ranga se kotrlja kao brojač
 - [x] Udarac na kraju svakog dijela koluta: bijeli bljesak, krhotine i iskre unatrag kao metak u zid (u svijetloj temi u boji ranga), grb dobije trzaj i bljesak pa se tek tada okrene na sljedeći rang; na Championu veći udarac
+- [x] Penjanje sporije (5 s), grb se na udarac jače trese (bačen u stranu pa se prigušeno smiri; na Championu najjače)
+- [x] Zvuk penjanja (Web Audio, bez datoteka): punjenje koje raste kroz svaki dio i rang, udarac (tup udar, prasak, zvon medalje), na Championu veći udarac i akord; kratka vibracija na udarac gdje mobitel podržava. Gdje preglednik ne da zvuk bez dodira, zvučnik u kutu ga uključi i ponovi penjanje
