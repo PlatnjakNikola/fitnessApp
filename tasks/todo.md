@@ -183,3 +183,5 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 
 ## Trinaesti krug: logo (11. 12. 2026.)
 - [x] Logo 8-2: M drži šipku koja se savija pod težinom, šipka jasno iznad M-a, svijetlo na crnom s narančastim utezima; M pretvoren u putanju (bez fonta), sve ikone i favicon
+- [x] Logo ipak 2-2 na crnom: bijela bučica, narančaste uši i rep (sve ikone i favicon)
+- [x] Penjanje rangova na naslovnoj glatko: prsten se puni jednim potezom (maska), grbovi i imena se pretapaju jedni u druge, sinusna krivulja 3 s, crtano po okviru bez ponovnog rendera; Champion se na kraju lagano slegne
