@@ -197,3 +197,4 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Svaki datum u godini ima svoj citat, isti svake godine (29. 2. posuđuje 1. 3.); zbirke se izmjenjuju dan za danom
 - [x] Citati se učitavaju tek kad se citat pokaže (posebna datoteka, 24 kB), glavni paket ostao iste veličine
 - [x] Provjera: tsc, vitest 133 (365, bez duplikata, sve različito kroz godinu), build, Playwright 4/4, slika
+- [x] Animacija naslovne realističnija: kolut sporiji (4,2 s), iskra na vrhu koluta u boji ranga, grb se okreće kao prava medalja (3D okret, tamniji kad je bočno, sjena se sužava), ime ranga se kotrlja kao brojač
