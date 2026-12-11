@@ -174,3 +174,9 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Prvi ekran manje "AI": bez neonskog prstena, reflektora, iskri i ljubičaste magle; isti papir i tinta kao citat dana (prati temu), rječnička natuknica "mus·cu·lus: 1 a muscle, 2 literally: a little mouse", rangovi kao ravnalo, naljepnica "No account needed"
 - [x] Novi logo: debelo M kojem iz zadnje noge izlazi mišji rep (tinta, kost, žar); favicon, ikone 192/512, maskable i iPhone ikona; logo i u zaglavlju prvog ekrana
 - [x] Provjera: tsc, vitest 133, build, Playwright 4/4, slike ekrana i ikone na početnom zaslonu
+
+## Dvanaesti krug: jedne boje za sve (11. 12. 2026.)
+- [x] Cijeli app u bojama naslovne: papir, tinta i žar (svijetla), topla crna, kost i žar (tamna); glavni gumbi tinta kao "Start", žar za naglaske, nagrade zlatne, Champion grimizni da se ne miješa sa žarom; manifest, splash, kartica za dijeljenje
+- [x] Naslovna između prve i zadnje: veliki grb koji se penje kroz ravni prsten (bez neona i čestica), latinska rečenica, "Heavy things don't lift themselves."
+- [x] Logo: bijeli miš odlučnog pogleda, uši su utezi (žar s rupom), na tamnoj podlozi; sve ikone
+- [x] Provjera: tsc, vitest 133, build, Playwright 4/4, slike ekrana obje teme
