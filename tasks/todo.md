@@ -143,3 +143,9 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Iz videa o dizajnu: tabular brojevi, balansirani naslovi, gumbi koji se lagano stisnu, sheet koji klizne gore, jedan ease-out za sve
 - [x] Iz videa o pravnim stvarima: Postavke → Privacy and health (podaci samo na mobitelu, bez praćenja i kolačića, savjeti nisu medicinski savjet); fontovi su već lokalni (nema Google Fonts)
 - [x] Kad odmor istekne ili se stisne Skip, ponavljanja se isprazne (zadnji broj ostaje kao sivi nagovještaj), kilaža ostaje; ako si za vrijeme odmora već upisao ponavljanja, ne dira ih
+
+## Sedmi krug: "9 zakona" (11. 12. 2026.)
+- [x] Doherty: ekran s logom odmah pri otvaranju (u index.html, u pravoj temi prije prvog crtanja), isti ekran dok se učitavaju podaci i trening; kostur dok se učitava opis vježbe
+- [x] Peak-end: na kraju uvođenja "You're all set!" s kvačicom koja se sama nacrta, sažetkom plana i "Let's go", jednom
+- [x] Goal-gradient: traka u uvođenju se glatko puni (već kreće od 1/7)
+- [x] Jakob, Hick, Fitts, Von Restorff, Miller, aesthetic-usability: app ih već poštuje (standardna donja traka, jedan glavni gumb dolje pod palcem, uvođenje u koracima)
