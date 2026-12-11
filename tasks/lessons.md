@@ -28,3 +28,5 @@
 - Zastavica "korisnik je mijenjao" ne smije se postaviti kod automatski napravljenog plana, inače upozorenja i oznake lažu.
 - Kvačica koju upisuje živi upit (Dexie) ne mijenja se odmah nakon klika: u e2e `click()` pa `toBeChecked()`, ne `check()`.
 - Pazi s `git checkout <datoteka>` za vraćanje privremene izmjene: vrati i sve druge necommitane izmjene u toj datoteci. Privremenu izmjenu radi na kopiji ili je makni ciljano.
+- Ime appa je Musculus. "Gorila" i "From mouse to gorilla" nisu ime (lige Mouse → Gorilla ostaju kao nazivi liga).
+- Novi tab u e2e (context.newPage) ne dobiva page.addInitScript: skripte koje moraju vrijediti svuda idu na context.

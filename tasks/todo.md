@@ -163,3 +163,9 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Napomena kad faze imaju svoj deload, a uključen je tjedan odmora nakon 8 tjedana (link na Postavke)
 - [x] Raspored polja faze na uskom ekranu: "Sets %" više ne ispada desno izvan kartice
 - [x] Provjera: tsc, vitest 131, build, Playwright 4/4 (novi korak: Nikolin plan, tjedan 12), slika ekrana
+
+## Deseti krug: prvi ekran, citat dana, ime (11. 12. 2026.)
+- [x] Prvi ekran kao pozornica: reflektor, žar i zrno, rangovi se penju od Bronze do Champion u prstenu, val na Championu; "Heavy things don't lift themselves." + "We checked." (Anton + Instrument Serif); uvijek taman
+- [x] Citat dana pri svakom otvaranju appa (jednom po otvaranju, nikad prvi put ni usred treninga): 35 provjerenih citata s autorom i djelom + "In plain gym" rečenica; svijetla tema kao stranica knjige, tamna kao kost na crnom; isključivo u Postavkama
+- [x] Ime: Musculus (lat. mišić, doslovno "mali miš"), na početnom zaslonu, u manifestu, naslovu, kartici, kopiji i CSV-u
+- [x] Provjera: tsc, vitest 133, build, Playwright 4/4 (+ citat dana), slike ekrana
