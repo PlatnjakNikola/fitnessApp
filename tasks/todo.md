@@ -149,3 +149,10 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Peak-end: na kraju uvođenja "You're all set!" s kvačicom koja se sama nacrta, sažetkom plana i "Let's go", jednom
 - [x] Goal-gradient: traka u uvođenju se glatko puni (već kreće od 1/7)
 - [x] Jakob, Hick, Fitts, Von Restorff, Miller, aesthetic-usability: app ih već poštuje (standardna donja traka, jedan glavni gumb dolje pod palcem, uvođenje u koracima)
+
+## Osmi krug (11. 12. 2026.)
+- [x] Zagrijavajuće serije više se ne dodaju same (ni na compound vježbama): samo kvačica "Warm-up set" ili "Add warm-up sets" (rampa iz radne kilaže, po jedan dodir)
+- [x] Kilaža i ponavljanja uvijek prazni; prijedlog (zadnja serija, napredak, % od 1RM, drop -20 %) samo kao sivi placeholder, i u redu "Today" blijedo dok ništa nije upisano; ploče po strani računaju se iz upisanog ili prijedloga
+- [x] "Last time" dodir i uređivanje stare serije i dalje upisuju vrijednosti (to je svjestan odabir)
+- [x] Uvođenje: novi korak "How do you want to rate your sets?" (osjećaj / RIR / RPE), ništa unaprijed odabrano, sprema se u profil
+- [x] Provjera: tsc, vitest 130, build, Playwright 4/4, slike ekrana
