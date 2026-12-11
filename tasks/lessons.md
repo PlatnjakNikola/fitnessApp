@@ -30,3 +30,4 @@
 - Pazi s `git checkout <datoteka>` za vraćanje privremene izmjene: vrati i sve druge necommitane izmjene u toj datoteci. Privremenu izmjenu radi na kopiji ili je makni ciljano.
 - Ime appa je Musculus. "Gorila" i "From mouse to gorilla" nisu ime (lige Mouse → Gorilla ostaju kao nazivi liga).
 - Novi tab u e2e (context.newPage) ne dobiva page.addInitScript: skripte koje moraju vrijediti svuda idu na context.
+- Nikoli "wow" ne znači neon, sjaj i čestice (to izgleda kao AI). Radi tipografija, papir i tinta, jedan naglasak (žar), naljepnica, šala u tekstu.

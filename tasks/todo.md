@@ -169,3 +169,8 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Citat dana pri svakom otvaranju appa (jednom po otvaranju, nikad prvi put ni usred treninga): 35 provjerenih citata s autorom i djelom + "In plain gym" rečenica; svijetla tema kao stranica knjige, tamna kao kost na crnom; isključivo u Postavkama
 - [x] Ime: Musculus (lat. mišić, doslovno "mali miš"), na početnom zaslonu, u manifestu, naslovu, kartici, kopiji i CSV-u
 - [x] Provjera: tsc, vitest 133, build, Playwright 4/4 (+ citat dana), slike ekrana
+
+## Jedanaesti krug (11. 12. 2026.)
+- [x] Prvi ekran manje "AI": bez neonskog prstena, reflektora, iskri i ljubičaste magle; isti papir i tinta kao citat dana (prati temu), rječnička natuknica "mus·cu·lus: 1 a muscle, 2 literally: a little mouse", rangovi kao ravnalo, naljepnica "No account needed"
+- [x] Novi logo: debelo M kojem iz zadnje noge izlazi mišji rep (tinta, kost, žar); favicon, ikone 192/512, maskable i iPhone ikona; logo i u zaglavlju prvog ekrana
+- [x] Provjera: tsc, vitest 133, build, Playwright 4/4, slike ekrana i ikone na početnom zaslonu
