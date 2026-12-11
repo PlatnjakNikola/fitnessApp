@@ -190,3 +190,10 @@ Tri neovisna pregleda (logika, podaci, ekrani) plus moj. Svaki nalaz provjeren u
 - [x] Serije tijekom treninga: ispod tablice "Sets today − N +" za trenutnu vježbu, samo za ovaj trening (plan ostaje); ne manje od već odrađenih, najviše 12; "Add set" kad je sve gotovo koristi isto; više nema privremenog brojača koji se gubio pri promjeni vježbe
 - [x] Citat dana jednom dnevno: na prvom otvaranju u danu, sljedeći tek idući dan (localStorage s datumom, označen tek kad se zatvori)
 - [x] Provjera: tsc, vitest 133, build, Playwright 4/4 (+ dodaj/oduzmi seriju, ne ispod odrađenih, plan netaknut)
+
+## Petnaesti krug: 365 citata (11. 12. 2026.)
+- [x] 330 novih citata u 5 zbirki po razdobljima (pet agenata, svaki svoji autori), 91 autor ukupno
+- [x] Neovisna provjera svih 360 (poseban agent): 13 ispravaka (npr. pravi tekst Thoreauova pisma, pravi Rooseveltov govor, ponovljeni vicevi), 10 izbačenih (duplikati po smislu), pa još 20 najslabijih da bude točno 365
+- [x] Svaki datum u godini ima svoj citat, isti svake godine (29. 2. posuđuje 1. 3.); zbirke se izmjenjuju dan za danom
+- [x] Citati se učitavaju tek kad se citat pokaže (posebna datoteka, 24 kB), glavni paket ostao iste veličine
+- [x] Provjera: tsc, vitest 133 (365, bez duplikata, sve različito kroz godinu), build, Playwright 4/4, slika
